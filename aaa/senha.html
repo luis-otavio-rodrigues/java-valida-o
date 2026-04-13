@@ -1,0 +1,16 @@
+
+      <h1>Digite sua senha(pelo menos, 8 dígitos, uma letra maiúscula )</h1>
+    <input type="text" id="senha">
+    <button onclick="validar2()">Validar</button><br><br><br>
+
+  /* verificar senha*/
+        function validar2(){
+            let valor2 = document.getElementById("senha").value;
+        let regex1 = /^[A-Z]+ {8}$/;
+
+        if(regex1.test(valor2)){
+            alert ("Senha valida")
+        }else{
+            alert ("Senha invalida")
+        }
+        }
